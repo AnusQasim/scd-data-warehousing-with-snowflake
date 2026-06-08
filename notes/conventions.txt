@@ -1,0 +1,2 @@
+ec2-scd-warehousing-aq
+kp-scd-warehousing-aq
